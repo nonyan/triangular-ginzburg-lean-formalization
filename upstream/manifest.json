@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "repository": "nonyan/triangular-ginzburg-classification",
+  "commit": "65faa9ecb13960b349714d1c1a82188201e1c10f",
+  "theorem": "Theorem 1.1 in paper/article_ja.md",
+  "verified_on": "2026-12-14",
+  "files": {
+    "paper/article_ja.md": "4ddc4672ec86eda6514e602ec2a645ae1722f1499d8a372024cb9f6d41bba614",
+    "certificates/345_signed.json": "53ba5d4f2e0e9fa9217ca19ca7e89aa94c380970e0bcc5293202b3ea4d0dff85",
+    "certificates/bridge_direct.json": "9cafc3adedc6501da6a7873a5af7c0f9e65d555f0100a03db1db39800a3cbad6",
+    "certificates/id204.json": "929ba53a3e7f739fffacadbbdf0028883daf8cad503b273ef6d11c87e7546374",
+    "verifier/check_article_inputs.py": "f45a21e8cf6f760ba09213ff1f6dd82fcb5beecd5b55e3f208e7cade4fb40192",
+    "verifier/verify_345.py": "a418cd33ca2fa4300f171db2726e7361631c22969be4b97270a02fb8f4d248e7",
+    "verifier/verify_bridge.py": "b0ca8ee5a51447bc9ce461a8ed714a640646b85449eaa9bfddef14bbb0138cef",
+    "verifier/verify_id204.py": "13000de6974f3d09ed972dc865ffa7162f0bd7168d3b11f5c6b984c6133e38d8"
+  }
+}
